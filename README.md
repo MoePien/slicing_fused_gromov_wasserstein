@@ -40,16 +40,6 @@ Since we avoid the underlying quadratic program, our sliced distance is numerica
 - LICENSE
 - README.md
 
-## Usage
-
-Graph comparison: Run GraphIsomorphismDetection.ipynb
-
-Shape retrieval / classification: Run ShapeClassification.ipynb
-
-Barycenter computation: Run 2d_Barycenters.ipynb
-
-Efficiency and timing tests: Run SFTLB_Time_Test.ipynb
-
 ## Citation
 
 If you use this code in your research, please cite:
