@@ -27,18 +27,18 @@ Since we avoid the underlying quadratic program, our sliced distance is numerica
 
 ## Repository Structure
 
-├── 2d_Barycenters.ipynb # Experiments for barycenters of 2D measures
-├── FGW_Plans.ipynb # Exploration of FGW transport plans
-├── GraphIsomorphismDetection.ipynb # Graph isomorphism detection experiments
-├── SFTLB_Time_Test.ipynb # Timing, efficiency tests and plots for sliced FGW
-├── ShapeClassification.ipynb # Shape classification experiments using SFGW
-├── graph_distances.py # Core implementations of GW/FGW distance computations
-├── utils_LGW.py # Utilities from `Linear GW', see https://github.com/Gorgotha/LGW/tree/master
-├── utils_eval.py # Evaluation functions for experiments
-├── utils_optim.py # Optimization routines for OT problems
-├── .gitignore
-├── LICENSE
-└── README.md
+- 2d_Barycenters.ipynb # Experiments for barycenters of 2D measures
+- FGW_Plans.ipynb # Exploration of FGW transport plans
+- GraphIsomorphismDetection.ipynb # Graph isomorphism detection experiments
+- SFTLB_Time_Test.ipynb # Timing, efficiency tests and plots for sliced FGW
+- ShapeClassification.ipynb # Shape classification experiments using SFGW
+- graph_distances.py # Core implementations of GW/FGW distance computations
+- utils_LGW.py # Utilities from `Linear GW', see https://github.com/Gorgotha/LGW/tree/master
+- utils_eval.py # Evaluation functions for experiments
+- utils_optim.py # Optimization routines for OT problems
+- .gitignore
+- LICENSE
+- README.md
 
 ## Usage
 
