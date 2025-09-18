@@ -1,6 +1,6 @@
 # Slicing Fused Gromov-Wasserstein (SFGW)
 
-This repository contains code accompanying the paper on **Slicing Fused Gromov-Wasserstein (SFGW)** distances, which introduces a novel slicing technique for the Gromov–Wasserstein (GW) and Fused Gromov–Wasserstein (FGW) distances.
+This repository contains code accompanying the paper on **Slicing Fused Gromov-Wasserstein distances**, which introduces a novel slicing technique for the Gromov–Wasserstein (GW) and Fused Gromov–Wasserstein (FGW) distances.
 
 ---
 
@@ -46,7 +46,7 @@ If you use this code in your research, please cite:
 
 ```
 @article{piening2025sfgw,
-  title={Sliced Fused Gromov-Wasserstein Distances for Structured Data},
+  title={A Novel Sliced Fused Gromov-Wasserstein Distance},
   author={Piening, Moritz and Beinert, Robert},
   journal={arXiv preprint  	arXiv:2508.02364},
   year={2025}
